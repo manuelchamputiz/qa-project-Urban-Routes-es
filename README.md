@@ -4,18 +4,20 @@
 
 Este proyecto contiene pruebas automatizadas para la aplicación Urban Routes utilizando Selenium WebDriver y Python.
 
-Las pruebas verifican:
+Las pruebas verifican el flujo completo de solicitud de un taxi, incluyendo:
 
-* Configuración de ruta
-* Selección de tarifa Comfort
-* Ingreso de número telefónico
-* Agregar método de pago
-* Agregar mensaje para el conductor
-* Activar manta y pañuelos
-* Agregar helados
-* Reserva de taxi
+* Configuración de ruta.
+* Selección de la tarifa Comfort.
+* Ingreso del número telefónico.
+* Agregar un método de pago.
+* Agregar un mensaje para el conductor.
+* Activar la opción de manta y pañuelos.
+* Agregar helados al pedido.
+* Reserva de un taxi.
 
-## Tecnologías utilizadas
+## Tecnologías y técnicas utilizadas
+
+### Tecnologías
 
 * Python 3
 * Selenium WebDriver
@@ -23,6 +25,14 @@ Las pruebas verifican:
 * ChromeDriver
 * Git
 * GitHub
+
+### Técnicas
+
+* Automatización de pruebas UI.
+* Localizadores Selenium (ID, XPath, CSS Selector y Class Name).
+* Esperas explícitas (WebDriverWait).
+* Patrón de diseño Page Object Model (POM).
+* Control de versiones con Git.
 
 ## Ejecución de las pruebas
 
