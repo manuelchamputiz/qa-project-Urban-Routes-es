@@ -39,7 +39,7 @@ Las pruebas verifican el flujo completo de solicitud de un taxi, incluyendo:
 1. Clonar el repositorio:
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
+git clone <https://github.com/manuelchamputiz/qa-project-Urban-Routes-es.git>
 ```
 
 2. Acceder al proyecto:
